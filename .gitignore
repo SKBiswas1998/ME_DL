@@ -1,0 +1,23 @@
+# Data (too large for git)
+data/
+*.zip
+
+# Outputs
+smoke_test_outputs/
+__pycache__/
+*.pyc
+
+# Model checkpoints
+*.pt
+*.pth
+
+# Claude Code
+.claude/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
